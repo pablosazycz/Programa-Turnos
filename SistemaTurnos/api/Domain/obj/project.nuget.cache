@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "M6F8hoP5Uwc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pablo\\OneDrive\\Escritorio\\Programa Turnos\\SistemaTurnos\\api\\Domain\\Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pablo\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512"
+  ],
+  "logs": []
+}
